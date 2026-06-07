@@ -143,6 +143,12 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\Documents\Blender Projects\After Hours.png" />
+    <Image Include="..\..\..\Pictures\Screenshots\cube.png" />
+    <Image Include="..\..\..\source\repos\OpenGLProject1\brick.png" />
+    <Image Include="..\..\Still Night.png" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

@@ -19,4 +19,18 @@
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\Still Night.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\..\..\Documents\Blender Projects\After Hours.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\..\..\Pictures\Screenshots\cube.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\..\..\source\repos\OpenGLProject1\brick.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
 </Project>
